@@ -7,18 +7,22 @@ const config: Config = {
   ],
   theme: {
     extend: {
+      boxShadow: {
+        glow: '0 8px 30px -8px rgba(109,74,255,0.45)',
+        soft: '0 4px 24px -6px rgba(15,23,42,0.08)',
+      },
       colors: {
         columbia: {
-          50: '#f0f7ff',
-          100: '#e0efff',
-          200: '#b9dfff',
-          300: '#7cc4ff',
-          400: '#36a5ff',
-          500: '#0c87f2',
-          600: '#006fcf',
-          700: '#0058a7',
-          800: '#004a8a',
-          900: '#003d72',
+          50: '#f5f3ff',
+          100: '#ede9fe',
+          200: '#ddd6fe',
+          300: '#c4b5fd',
+          400: '#a78bfa',
+          500: '#8b5cf6',
+          600: '#6d4aff',
+          700: '#5b36e0',
+          800: '#4a2bb8',
+          900: '#3b2391',
         },
       },
     },

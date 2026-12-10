@@ -39,15 +39,15 @@ export default function SignInPage() {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
-      <div className="bg-white rounded-2xl shadow-lg p-8 w-full max-w-md">
+    <div className="min-h-screen flex items-center justify-center p-4">
+      <div className="glass border border-white/70 rounded-3xl shadow-soft p-8 w-full max-w-md fade-up">
         <div className="flex justify-center mb-6">
-          <div className="w-16 h-16 bg-columbia-100 rounded-full flex items-center justify-center">
-            <Lock className="w-8 h-8 text-columbia-600" />
+          <div className="w-16 h-16 bg-gradient-to-br from-columbia-500 to-sky-500 rounded-2xl shadow-glow flex items-center justify-center">
+            <Lock className="w-8 h-8 text-white" />
           </div>
         </div>
 
-        <h1 className="text-2xl font-semibold text-center text-slate-800 mb-2">
+        <h1 className="text-2xl font-semibold text-center gradient-text mb-2">
           Welcome to MBA Copilot
         </h1>
         <p className="text-slate-500 text-center mb-6">
@@ -65,7 +65,7 @@ export default function SignInPage() {
                   type="password"
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  className="w-full px-4 py-3 border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-columbia-500 focus:border-transparent pl-11"
+                  className="w-full px-4 py-3 border border-slate-200 bg-white/80 rounded-xl focus:outline-none focus:ring-2 focus:ring-columbia-500 focus:border-transparent pl-11"
                   placeholder="Enter your password"
                   required
                   autoFocus
@@ -82,7 +82,7 @@ export default function SignInPage() {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full py-3 bg-columbia-600 text-white rounded-lg hover:bg-columbia-700 transition-colors font-medium disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full py-3 bg-gradient-to-r from-columbia-600 to-sky-500 text-white rounded-xl shadow-glow hover:brightness-110 transition font-medium disabled:opacity-50 disabled:cursor-not-allowed"
             >
               {isLoading ? 'Signing in...' : 'Sign In'}
             </button>
